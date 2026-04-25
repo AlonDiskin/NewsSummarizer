@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_server_error">Remote server error</string>
+    <string name="device_connection_error">Device connection error</string>
+    <string name="news_feature_error">News Feature error</string>
+    <string name="button_retry">Retry</string>
+    <string name="button_share">Share</string>
+    <string name="button_view_source">View Source</string>
+    <string name="share_article_summary_format">Check out this AI summary of \"%1$s\":\n\n%2$s</string>
+    <string name="share_article_format">Read this article: %1$s</string>
+</resources>

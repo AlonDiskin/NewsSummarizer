@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/news_nav_graph"
+    app:startDestination="@id/newsFeedFragment">
+
+    <fragment
+        android:id="@+id/newsFeedFragment"
+        android:name="com.alon.newssummarizer.news.ui.controller.NewsFeedFragment"
+        android:label="News"
+        tools:layout="@layout/fragment_news_feed">
+        <action
+            android:id="@+id/action_newsFeedFragment_to_newsArticleFragment"
+            app:destination="@id/newsArticleFragment" />
+        <action
+            android:id="@+id/action_newsFeedFragment_to_newsArticleSummaryDialog"
+            app:destination="@id/newsArticleSummaryDialog" />
+    </fragment>
+    <fragment
+        android:id="@+id/newsArticleFragment"
+        android:name="com.alon.newssummarizer.news.ui.controller.NewsArticleFragment"
+        android:label="Article"
+        tools:layout="@layout/fragment_news_article"/>
+    <dialog
+        android:id="@+id/newsArticleSummaryDialog"
+        android:name="com.alon.newssummarizer.news.ui.controller.NewsArticleSummaryDialog"
+        android:label="NewsArticleSummaryDialog"
+        tools:layout="@layout/dialog_news_summary"/>
+</navigation>

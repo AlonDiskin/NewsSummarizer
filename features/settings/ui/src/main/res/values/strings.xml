@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="key_enable_ai_summarizer">enable_ai_summarizer</string>
+    <string name="ai_summarizer_summarization_is_disabled">AI Summarization is disabled.</string>
+    <string name="ai_summarizer_ai_summarization_enabled">AI Summarization provided.</string>
+    <string name="label_settings_fragment">Settings</string>
+</resources>

@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NewsSummarizer" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Icons should be white on the green primary color -->
+        <item name="android:windowLightStatusBar">true</item> // false
+    </style>
+
+    <style name="Theme.NewsSummarizer" parent="Base.Theme.NewsSummarizer" />
+</resources>

@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NewsSummarizer" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Status bar color matches primary color -->
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+        <!-- In dark mode, icons are typically light by default -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
