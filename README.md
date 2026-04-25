@@ -25,9 +25,9 @@ An Android application demonstrating a robust, production-ready architecture. It
 
 ## 📱 Screenshots
 
-| News Feed | Article Details | AI Summary | Settings |
+| News Feed | AI Summary | Settings | Article Details |
 | :---: | :---: | :---: | :---: |
-| ![News Feed](img/Screenshot_20260425_123050_TechNews.jpg) | ![Article Details](img/Screenshot_20260425_123105_TechNews.jpg) | ![AI Summary](img/Screenshot_20260425_123112_TechNews.jpg) | ![Settings](img/Screenshot_20260425_123124_TechNews.jpg) |
+| ![News Feed](img/Screenshot_20260425_123050_TechNews.jpg) | ![AI Summary](img/Screenshot_20260425_123105_TechNews.jpg) | ![Settings](img/Screenshot_20260425_123112_TechNews.jpg) | ![Article Details](img/Screenshot_20260425_123124_TechNews.jpg) |
 
 ---
 
